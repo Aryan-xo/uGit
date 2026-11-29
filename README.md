@@ -14,7 +14,17 @@ Since `ugit` is written in Java, you need to compile the source files and run it
    javac src/ugit/model/*.java src/ugit/storage/*.java src/ugit/commands/*.java src/ugit/Main.java
    ```
 
-2. **Run ugit from anywhere (Windows)**
+2. **Run it**
+
+   macOS / Linux:
+   ```bash
+   java -cp src ugit.Main init
+   # optional: alias ugit="java -cp $(pwd)/src ugit.Main"
+   ```
+
+   Windows: use the bundled `ugit.bat` wrapper (see below).
+
+3. **Run ugit from anywhere (Windows)**
    To use `ugit` globally in any project folder:
    - Copy the absolute path to this `ugit` project folder (e.g., `C:\Users\YourName\Documents\ugit`).
    - Add this path to your system's `PATH` environment variable.
@@ -64,4 +74,3 @@ These commands expose how `ugit` works under the hood.
 
 - **`ugit write-tree`**
   Reads the current staging area (`index.json`) and writes nested `Tree` objects into the object database representing the directory structure. Prints the root tree hash.
-# uGit
